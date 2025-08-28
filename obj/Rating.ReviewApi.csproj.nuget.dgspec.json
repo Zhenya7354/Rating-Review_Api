@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Zhenya\\source\\repos\\Rating.ReviewApi\\Rating.ReviewApi\\Rating.ReviewApi.csproj": {}
+    "C:\\Users\\Zhenya\\source\\repos\\Rating.ReviewApi\\RatingReviewApi\\Rating.ReviewApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Zhenya\\source\\repos\\Rating.ReviewApi\\Rating.ReviewApi\\Rating.ReviewApi.csproj": {
+    "C:\\Users\\Zhenya\\source\\repos\\Rating.ReviewApi\\RatingReviewApi\\Rating.ReviewApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Zhenya\\source\\repos\\Rating.ReviewApi\\Rating.ReviewApi\\Rating.ReviewApi.csproj",
+        "projectUniqueName": "C:\\Users\\Zhenya\\source\\repos\\Rating.ReviewApi\\RatingReviewApi\\Rating.ReviewApi.csproj",
         "projectName": "Rating.ReviewApi",
-        "projectPath": "C:\\Users\\Zhenya\\source\\repos\\Rating.ReviewApi\\Rating.ReviewApi\\Rating.ReviewApi.csproj",
+        "projectPath": "C:\\Users\\Zhenya\\source\\repos\\Rating.ReviewApi\\RatingReviewApi\\Rating.ReviewApi.csproj",
         "packagesPath": "C:\\Users\\Zhenya\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Zhenya\\source\\repos\\Rating.ReviewApi\\Rating.ReviewApi\\obj\\",
+        "outputPath": "C:\\Users\\Zhenya\\source\\repos\\Rating.ReviewApi\\RatingReviewApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
